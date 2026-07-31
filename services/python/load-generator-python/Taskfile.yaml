@@ -1,8 +1,8 @@
 version: "3"
 
 vars:
-  IMAGE_REPO: sidpalas/devops-directive-kubernetes-course-load-generator-python
-  IMAGE_TAG: foobarbaz
+  IMAGE_REPO: komardinec/api-load-generator-python
+  IMAGE_TAG: V1
   SERVICE_RELEASE_TAG: services/python/load-generator-python
 
 includes:

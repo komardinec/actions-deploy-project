@@ -2,8 +2,8 @@ version: "3"
 
 vars:
   DATABASE_URL: "postgres://postgres:P@ssw0rd@localhost:5432/postgres"
-  IMAGE_REPO: sidpalas/devops-directive-docker-course-api-node
-  IMAGE_TAG: foobarbaz
+  IMAGE_REPO: komardinec/nodejs-api
+  IMAGE_TAG: V1
   SERVICE_RELEASE_TAG: services/node/api-node
 
 includes:

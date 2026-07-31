@@ -1,0 +1,7 @@
+{
+    "ref": "refs/tags/services/go/api-golang@V1",
+    "ref_type": "tag",
+    "repository": {
+        "default_branch": "main"
+    }
+}

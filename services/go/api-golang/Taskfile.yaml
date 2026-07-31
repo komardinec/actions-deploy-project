@@ -2,8 +2,8 @@ version: "3"
 
 vars:
   DATABASE_URL: "postgres://postgres:P@ssw0rd@localhost:5432/postgres"
-  IMAGE_REPO: sidpalas/devops-directive-docker-course-api-golang
-  IMAGE_TAG: foobarbaz
+  IMAGE_REPO: komardinec/api-golang
+  IMAGE_TAG: V1
   SERVICE_RELEASE_TAG: services/go/api-golang
 
 includes:
