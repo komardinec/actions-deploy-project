@@ -1,8 +1,8 @@
 {   
     "inputs": {
         "service": "services/node/api-node",
-        "version": "V1",
-        "environment": "staging"
+        "version": "V1.1",
+        "environment": "production"
 
 }
 }

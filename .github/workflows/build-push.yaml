@@ -119,3 +119,13 @@ jobs:
                 platforms: linux/amd64
                 cache-from: type=gha
                 cache-to: type=gha, mode=max
+            
+            - name: Trigger deploy workflow
+              if: ${{ !env.ACT }}
+              env:
+                GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+              run: |
+                gh workflow run update-gitops-manifest.yaml \
+                  --field service=${{ matrix.service }} \
+                  --field version=${{ steps.image-tag.outputs.version }} \
+                  --field environment=${{ needs.filter.outputs.environment }}
